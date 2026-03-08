@@ -1,18 +1,11 @@
-# Purpose
-This repository is the base template that should be used for all future businesses, including basic files such as navbar, footer, and other configs.
-
-# Business Name
-
-Replace this README with business-specific details.
+# Painted Pot
 
 ---
 
 ## 🚀 Overview
 
-Short description of the business and what this website is for.
-
-Example:
-"This website serves as the official online presence for [Business Name], showcasing services, contact information, and brand identity."
+The Painted Pot is a popular Brooklyn-based, all-inclusive pottery studio and art center specializing in paint-your-own pottery, clay hand-building, mosaics, and canvas painting. This website serves to let people
+schedule private lessons, learn about upcoming events, and more.
 
 ---
 
@@ -50,7 +43,7 @@ npm run dev
 
 ---
 
-## ✏️ Customization Checklist
+## ✏️ Checklist
 
 - [ ] Replace Business Name in navbar + footer
 - [ ] Update metadata in `src/app/layout.tsx`
