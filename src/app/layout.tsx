@@ -3,8 +3,8 @@ import Navbar from "@/lib/components/navbar"
 import Footer from "@/lib/components/footer"
 
 export const metadata = {
-  title: "Business Name",
-  description: "Short description of the business."
+  title: "Painted Pot",
+  description: "An all inclusive studio for pottery painting, clay, acrylics, and more."
 }
 
 export default function RootLayout({
