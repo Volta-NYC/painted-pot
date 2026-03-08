@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="border-t mt-16">
       <div className="max-w-6xl mx-auto px-6 py-8 text-sm text-gray-500 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-col gap-1">
-          <div>© {new Date().getFullYear()} Business Name</div>
+          <div>© {new Date().getFullYear()} Painted Pots</div>
           <Link
             href="https://nyc.voltanpo.org"
             target="_blank"
