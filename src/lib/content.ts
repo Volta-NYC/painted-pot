@@ -118,7 +118,7 @@ export const studio = {
 export const navGroups = [
   {
     label: "Classes & Camps",
-    href: "/kids-teens-in-person-classes",
+    href: "/classes-and-camps",
     items: [
       {
         label: "Kids & Teens Classes",
@@ -138,7 +138,7 @@ export const navGroups = [
   },
   {
     label: "Studio",
-    href: "/walk-in-pottery-painting",
+    href: "/studio",
     items: [
       { label: "Pottery Painting", href: "/walk-in-pottery-painting" },
       { label: "Private Lessons", href: "/handbuilding-private-lesson" },
@@ -149,7 +149,7 @@ export const navGroups = [
   },
   {
     label: "Parties",
-    href: "/kids-parties",
+    href: "/parties",
     items: [
       { label: "Kid's Parties", href: "/kids-parties" },
       { label: "Private Parties", href: "/adult-parties" },
@@ -158,7 +158,7 @@ export const navGroups = [
   },
   {
     label: "To-Go",
-    href: "/pottery-to-go",
+    href: "/to-go",
     items: [
       { label: "Pottery To Go", href: "/pottery-to-go" },
       { label: "Clay Project To-Go", href: "/pottery-clay-kit-to-go" },
@@ -214,28 +214,28 @@ export const homePrograms: Card[] = [
     title: "Classes & Camps",
     body: "Kids, teens, and adults can explore handbuilding, clay and art, pottery painting, mosaics, canvas, and more.",
     image: { src: "/images/clayfun-sq2-250x250-1.png", alt: "Clay handbuilding project" },
-    href: "/kids-teens-in-person-classes",
+    href: "/classes-and-camps",
     cta: "Explore classes",
   },
   {
     title: "In-Studio Experiences",
     body: "Reserve time for pottery painting, clay, acrylics, mosaics, and hands-on studio creativity.",
     image: { src: "/images/painting-pottery-sq727.jpg", alt: "Pottery painting in studio" },
-    href: "/walk-in-pottery-painting",
+    href: "/studio",
     cta: "Plan a visit",
   },
   {
     title: "Parties & Events",
     body: "Create a lasting memory with canvas, mosaics, pottery painting, handbuilding, groups, and private events.",
     image: { src: "/images/bday-sq.png", alt: "Painted Pot birthday party" },
-    href: "/kids-parties",
+    href: "/parties",
     cta: "Browse parties",
   },
   {
     title: "Art At Home",
     body: "Take the fun home with clay projects, painting kits, pottery, mosaics, canvas paintings, and to-go supplies.",
     image: { src: "/images/clay-togo-sq-300x300.png", alt: "Clay project to-go kit" },
-    href: "/pottery-to-go",
+    href: "/to-go",
     cta: "Shop to-go ideas",
   },
 ]
@@ -356,6 +356,186 @@ const classPolicyText = [
 ]
 
 export const pages: ContentPage[] = [
+  {
+    slug: "classes-and-camps",
+    navTitle: "Classes & Camps",
+    eyebrow: "Classes & camps",
+    title: "Classes & Camps",
+    description: "Offering a wide range of classes and camps for kids and adults, including handbuilding, clay and art, and more.",
+    image: { src: "/images/clayfun-sq2-250x250-1.png", alt: "Classes and camps at Painted Pot" },
+    cta: { label: "Kids & teens classes", href: "/kids-teens-in-person-classes" },
+    secondaryCta: { label: "Camp programs", href: "/camp" },
+    sections: [
+      {
+        type: "cards",
+        title: "Explore classes and camps",
+        columns: "two",
+        cards: [
+          {
+            title: "Kids & Teens In-Person Classes",
+            body: "Browse in-person class options for kids and teens including clay camps, afterschool clay and art, and painting.",
+            image: { src: "/images/105859517_l_normal_none-scaled-e1683385861562-250x250.jpeg", alt: "Kids class" },
+            href: "/kids-teens-in-person-classes",
+            cta: "Open classes",
+          },
+          {
+            title: "Afterschool Clay & Art",
+            body: "Small-group instruction in handbuilding, sculpture, pottery painting, mosaics, and canvas.",
+            image: { src: "/images/clayfun-sq2.png", alt: "Afterschool clay and art" },
+            href: "/kids-teens-in-person-classes/kids-clay-art-class-spring-2026-semester",
+            cta: "See semester",
+          },
+          {
+            title: "Camp Programs",
+            body: "Creative camp experiences with clay, canvas, mosaics, and guided projects.",
+            image: { src: "/images/join-us-for-another-fun-event-1024x1024.png", alt: "Camp programs" },
+            href: "/camp",
+            cta: "Browse camps",
+          },
+          {
+            title: "Adult In-Person Classes",
+            body: "All-level adult handbuilding classes plus additional class pathways.",
+            image: { src: "/images/IMG-9769-scaled.jpg", alt: "Adult class" },
+            href: "/adult-in-person-classes",
+            cta: "Open adult classes",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "studio",
+    navTitle: "Studio",
+    eyebrow: "In-studio experiences",
+    title: "Studio",
+    description: "An all-inclusive studio for pottery painting, clay, acrylics, mosaics, and creative experiences.",
+    image: { src: "/images/MG_4370-copy.jpg", alt: "Painted Pot studio" },
+    cta: { label: "Reserve studio time", href: studio.reservationHref, external: true },
+    sections: [
+      {
+        type: "cards",
+        title: "Studio experiences",
+        columns: "two",
+        cards: [
+          {
+            title: "Pottery Painting",
+            body: "Play with clay in the studio, paint a pot, and create a finished piece with firing included.",
+            image: { src: "/images/paintingpottery-sq.png", alt: "Pottery painting" },
+            href: "/walk-in-pottery-painting",
+            cta: "Open pottery painting",
+          },
+          {
+            title: "Private Lessons",
+            body: "Flexible private handbuilding instruction with a skilled instructor.",
+            image: { src: "/images/54563212_l.jpeg", alt: "Private handbuilding lesson" },
+            href: "/handbuilding-private-lesson",
+            cta: "View lessons",
+          },
+          {
+            title: "Day Trips & Groups",
+            body: "School and group studio visits with guided projects and firing.",
+            image: { src: "/images/van-painterv2.png", alt: "Day trips and groups" },
+            href: "/day-trips-groups",
+            cta: "Open group options",
+          },
+          {
+            title: "Gallery",
+            body: "See studio snapshots across classes, parties, camps, and projects.",
+            image: { src: "/images/paintedpotbk.webp", alt: "Studio gallery" },
+            href: "/gallery",
+            cta: "Open gallery",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "parties",
+    navTitle: "Parties",
+    eyebrow: "Parties & events",
+    title: "Parties",
+    description: "Create lasting memories with kids parties, private parties, groups, and parties-to-go options.",
+    image: { src: "/images/bday-sq.png", alt: "Parties and events at Painted Pot" },
+    cta: { label: "Kid's parties", href: "/kids-parties" },
+    secondaryCta: { label: "Private parties", href: "/adult-parties" },
+    sections: [
+      {
+        type: "cards",
+        title: "Party options",
+        columns: "two",
+        cards: [
+          {
+            title: "Kid's Parties",
+            body: "Fun, hands-on birthday parties where young artists craft and paint projects.",
+            image: { src: "/images/painters.jpg", alt: "Kids parties" },
+            href: "/kids-parties",
+            cta: "Open kid's parties",
+          },
+          {
+            title: "Private Parties",
+            body: "Celebrate birthdays, showers, company events, and more in the studio.",
+            image: { src: "/images/adultparties-sq.png", alt: "Private parties" },
+            href: "/adult-parties",
+            cta: "Open private parties",
+          },
+          {
+            title: "Schools & Groups",
+            body: "Book day trips and group sessions with guided creative activities.",
+            image: { src: "/images/school-sqv2.jpg", alt: "Schools and groups" },
+            href: "/day-trips-groups",
+            cta: "Open groups",
+          },
+          {
+            title: "Parties To-Go",
+            body: "Run a pottery party at home with fired and non-fired options.",
+            image: { src: "/images/parties-to-go-sq.png", alt: "Parties to-go" },
+            href: "/parties-to-go",
+            cta: "Open parties to-go",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "to-go",
+    navTitle: "To-Go",
+    eyebrow: "Art at home",
+    title: "To-Go",
+    description: "Take the fun home with pottery, clay projects, painting kits, and to-go store options.",
+    image: { src: "/images/clay-togo-sq-300x300.png", alt: "To-go projects" },
+    cta: { label: "Pottery to-go", href: "/pottery-to-go" },
+    secondaryCta: { label: "To-go store", href: "/to-go-store" },
+    sections: [
+      {
+        type: "cards",
+        title: "To-go options",
+        columns: "three",
+        cards: [
+          {
+            title: "Pottery To Go",
+            body: "Choose pottery and supplies, paint at home, then return items for glazing and firing.",
+            image: { src: "/images/shop-sq.png", alt: "Pottery to-go" },
+            href: "/pottery-to-go",
+            cta: "Open pottery to-go",
+          },
+          {
+            title: "Clay Project To-Go",
+            body: "Take-home clay kit with tools, clay, and instructions for creative projects.",
+            image: { src: "/images/newicon.png", alt: "Clay project to-go" },
+            href: "/pottery-clay-kit-to-go",
+            cta: "Open clay kit",
+          },
+          {
+            title: "Online To-Go Store",
+            body: "Browse additional project options and party-to-go variants.",
+            image: { src: "/images/shop-sq-2-300x300.png", alt: "Online to-go store" },
+            href: "/to-go-store",
+            cta: "Open to-go store",
+          },
+        ],
+      },
+    ],
+  },
   {
     slug: "contact",
     navTitle: "Contact",
