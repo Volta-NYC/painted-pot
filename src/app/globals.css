@@ -2,11 +2,182 @@
 @tailwind components;
 @tailwind utilities;
 
-html, body {
-  padding: 0;
-  margin: 0;
+:root {
+  --cream: 255 248 237;
+  --ink: 23 32 51;
+  --terracotta: 200 110 74;
+  --teal: 118 46 230;
+  --plum: 46 18 110;
+  --gold: 255 214 44;
+  --clay: 236 224 242;
 }
 
 * {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body), "Trebuchet MS", sans-serif;
+  background:
+    radial-gradient(circle at 10% 10%, rgb(var(--teal) / 0.3), transparent 30rem),
+    radial-gradient(circle at 84% 12%, rgb(var(--plum) / 0.24), transparent 26rem),
+    radial-gradient(circle at 70% 82%, rgb(var(--gold) / 0.24), transparent 28rem),
+    rgb(var(--cream));
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.bg-cream {
+  background-color: rgb(var(--cream));
+}
+
+.bg-ink {
+  background-color: rgb(var(--ink));
+}
+
+.bg-terracotta {
+  background-color: rgb(var(--terracotta));
+}
+
+.bg-teal {
+  background-color: rgb(var(--teal));
+}
+
+.bg-gold {
+  background-color: rgb(var(--gold));
+}
+
+.bg-plum {
+  background-color: rgb(var(--plum));
+}
+
+.bg-clay {
+  background-color: rgb(var(--clay));
+}
+
+.text-cream {
+  color: rgb(var(--cream));
+}
+
+.text-ink {
+  color: rgb(var(--ink));
+}
+
+.text-terracotta {
+  color: rgb(var(--terracotta));
+}
+
+.text-teal {
+  color: rgb(var(--teal));
+}
+
+.text-gold {
+  color: rgb(var(--gold));
+}
+
+.text-plum {
+  color: rgb(var(--plum));
+}
+
+.border-ink\/10 {
+  border-color: rgb(var(--ink) / 0.1);
+}
+
+.section-pad {
+  padding-top: clamp(4rem, 8vw, 7rem);
+  padding-bottom: clamp(4rem, 8vw, 7rem);
+}
+
+.site-shell {
+  position: relative;
+}
+
+.site-shell::before {
+  background-image:
+    url("data:image/svg+xml,%3Csvg width='160' height='160' viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23764bf2' stroke-opacity='0.2' stroke-width='1.3'%3E%3Cpath d='M80 10 100 40 136 40 150 80 136 120 100 120 80 150 60 120 24 120 10 80 24 40 60 40Z'/%3E%3Cpath d='M80 30 110 50 130 80 110 110 80 130 50 110 30 80 50 50Z'/%3E%3Cpath d='M0 80H160M80 0V160M24 40 136 120M24 120 136 40'/%3E%3C/g%3E%3Cg fill='none' stroke='%23ffd62c' stroke-opacity='0.22' stroke-width='1.1'%3E%3Ccircle cx='80' cy='80' r='18'/%3E%3Cpath d='M36 80H124M80 36V124'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(135deg, rgb(var(--teal) / 0.14), transparent 38%, rgb(var(--gold) / 0.2));
+  background-size: 160px 160px, auto;
+  content: "";
+  inset: 0;
+  opacity: 0.56;
+  pointer-events: none;
+  position: fixed;
+  z-index: -1;
+}
+
+.geometry-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='160' height='160' viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%236a38df' stroke-opacity='0.7' stroke-width='1.15'%3E%3Cpath d='M80 8 110 30 152 30 152 72 130 80 152 88 152 130 110 130 80 152 50 130 8 130 8 88 30 80 8 72 8 30 50 30Z'/%3E%3Cpath d='M80 28 108 52 132 80 108 108 80 132 52 108 28 80 52 52Z'/%3E%3Cpath d='M30 30 130 130M130 30 30 130M80 28V132M28 80H132'/%3E%3C/g%3E%3Cg fill='none' stroke='%23ffd62c' stroke-opacity='0.68' stroke-width='1.05'%3E%3Ccircle cx='80' cy='80' r='14'/%3E%3Cpath d='M58 80H102M80 58V102'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+.image-frame::after {
+  background: linear-gradient(180deg, transparent 48%, rgba(23, 32, 51, 0.22));
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+}
+
+.typewriter-cursor {
+  animation: blink 1.05s steps(1, end) infinite;
+  border-right: 0.08em solid rgb(var(--terracotta));
+  margin-left: 0.08em;
+}
+
+.animate-rise {
+  animation: rise 0.9s ease both;
+}
+
+.animate-float {
+  animation: floatIn 1s ease 0.1s both, gentleFloat 7s ease-in-out 1.1s infinite;
+}
+
+@keyframes blink {
+  0%, 45% { opacity: 1; }
+  46%, 100% { opacity: 0; }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: translateY(26px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
 }
