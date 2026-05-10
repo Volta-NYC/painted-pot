@@ -3,6 +3,7 @@ import { Fraunces, Nunito_Sans } from "next/font/google"
 import "./globals.css"
 import Navbar from "@/lib/components/navbar"
 import Footer from "@/lib/components/footer"
+import ScrollWaveOverlay from "@/lib/components/scroll-wave-overlay"
 
 const display = Fraunces({
   subsets: ["latin"],
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body className="min-h-screen bg-cream text-ink antialiased">
         <div className="site-shell min-h-screen overflow-hidden">
+          <ScrollWaveOverlay />
           <Navbar />
           <main>{children}</main>
           <Footer />

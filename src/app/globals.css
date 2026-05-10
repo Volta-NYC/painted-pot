@@ -10,6 +10,8 @@
   --plum: 46 18 110;
   --gold: 255 214 44;
   --clay: 236 224 242;
+  --wave-scroll: 0;
+  --wave-shift: 0px;
 }
 
 * {
@@ -97,6 +99,50 @@ body {
 
 .site-shell {
   position: relative;
+  z-index: 0;
+}
+
+.site-shell > header,
+.site-shell > main,
+.site-shell > footer {
+  position: relative;
+  z-index: 1;
+}
+
+.scroll-wave-layer {
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: fixed;
+  z-index: 0;
+}
+
+.scroll-wave {
+  left: -8vw;
+  position: absolute;
+  width: 116vw;
+  will-change: transform;
+}
+
+.scroll-wave-a {
+  fill: rgb(var(--teal) / 0.16);
+  top: 16vh;
+  transform: translateX(calc(var(--wave-shift) * -0.18));
+  animation: waveDriftA 18s linear infinite;
+}
+
+.scroll-wave-b {
+  fill: rgb(var(--gold) / 0.2);
+  top: 44vh;
+  transform: translateX(calc(var(--wave-shift) * 0.12));
+  animation: waveDriftB 22s linear infinite;
+}
+
+.scroll-wave-c {
+  bottom: -6vh;
+  fill: rgb(var(--plum) / 0.16);
+  transform: translateX(calc(var(--wave-shift) * -0.1));
+  animation: waveDriftC 26s linear infinite;
 }
 
 .site-shell::before {
@@ -169,6 +215,24 @@ body {
 @keyframes gentleFloat {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-12px); }
+}
+
+@keyframes waveDriftA {
+  0% { transform: translateX(calc(var(--wave-shift) * -0.18)) translateY(0); }
+  50% { transform: translateX(calc(var(--wave-shift) * -0.22)) translateY(8px); }
+  100% { transform: translateX(calc(var(--wave-shift) * -0.18)) translateY(0); }
+}
+
+@keyframes waveDriftB {
+  0% { transform: translateX(calc(var(--wave-shift) * 0.12)) translateY(0); }
+  50% { transform: translateX(calc(var(--wave-shift) * 0.16)) translateY(-10px); }
+  100% { transform: translateX(calc(var(--wave-shift) * 0.12)) translateY(0); }
+}
+
+@keyframes waveDriftC {
+  0% { transform: translateX(calc(var(--wave-shift) * -0.1)) translateY(0); }
+  50% { transform: translateX(calc(var(--wave-shift) * -0.15)) translateY(10px); }
+  100% { transform: translateX(calc(var(--wave-shift) * -0.1)) translateY(0); }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1809,7 +1809,7 @@ export const pages: ContentPage[] = [
     title: "My Account",
     description: "Use this account hub for login, profile details, and account support information.",
     cta: { label: "Log in", href: "/my-account/edit-account" },
-    secondaryCta: { label: "Forgot password", href: "/my-account/lost-password" },
+    secondaryCta: { label: "Create account", href: "/my-account/create-account" },
     sections: [
       {
         type: "intro",
@@ -1822,11 +1822,39 @@ export const pages: ContentPage[] = [
       {
         type: "cards",
         title: "Account links",
-        columns: "three",
+        columns: "four",
         cards: [
           { title: "Account Info", body: "Profile and login details.", href: "/my-account/edit-account", cta: "Open account info" },
+          { title: "Create Account", body: "Set up a new account profile.", href: "/my-account/create-account", cta: "Open create account" },
           { title: "Add Firing Fee Funds", body: "Account funds information for firing fees.", href: "/my-account/account-funds", cta: "View account funds" },
           { title: "Calculate & Purchase Firings", body: "Firing fee calculator and pricing reference.", href: "/product/firing", cta: "Open firing fees" },
+          { title: "Forgot Password", body: "Request a password reset.", href: "/my-account/lost-password", cta: "Open reset form" },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "my-account/create-account",
+    navTitle: "Create Account",
+    eyebrow: "Account",
+    title: "Create Account",
+    description: "Set up your account profile to access studio account features.",
+    sections: [
+      {
+        type: "details",
+        title: "Create account details",
+        items: [
+          { label: "First name", value: "Required" },
+          { label: "Last name", value: "Required" },
+          { label: "Email", value: "Required" },
+          { label: "Password", value: "Required" },
+        ],
+      },
+      {
+        type: "prose",
+        title: "Need help?",
+        body: [
+          `If you need help creating an account, contact ${studio.email}.`,
         ],
       },
     ],
