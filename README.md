@@ -1,61 +1,18 @@
-# Purpose
-This repository is the base template that should be used for all future businesses, including basic files such as navbar, footer, and other configs.
+# Painted Pot Frontend
 
-# Business Name
+A polished Next.js/Tailwind rebuild of the Painted Pot public website. The frontend preserves the current live-site content and imagery for pottery painting, classes, camps, private lessons, parties, groups, policies, staff, and to-go offerings while intentionally leaving payment and checkout flows outside this build.
 
-Replace this README with business-specific details.
-
----
-
-## 🚀 Overview
-
-Short description of the business and what this website is for.
-
-Example:
-"This website serves as the official online presence for [Business Name], showcasing services, contact information, and brand identity."
-
----
-
-## 🛠 Tech Stack
-
-- Next.js (App Router)
-- TypeScript
-- Tailwind CSS
-- Hosted on Vercel
-
----
-
-## 📂 Project Structure
-
-- `src/app` → App Router (homepage, layout, globals)
-- `src/app/pages` → Site pages (About, Contact, etc.)
-- `src/lib/components` → Shared UI components (Navbar/Footer)
-- `public` → Static assets
-
----
-
-## 🧑‍💻 Development
-
-Install dependencies:
+## Commands
 
 ```bash
 npm install
-```
-
-Run locally:
-
-```bash
 npm run dev
+npm run build
 ```
 
----
+## Notes
 
-## ✏️ Customization Checklist
-
-- [ ] Replace Business Name in navbar + footer
-- [ ] Update metadata in `src/app/layout.tsx`
-- [ ] Replace homepage content (`src/app/page.tsx`)
-- [ ] Update About + Contact pages (`src/app/pages/*`)
-- [ ] Replace favicon + assets in `public/`
-- [ ] Update SEO metadata
-- [ ] (Optional) Update Volta credit link text / URL in the footer
+- Live site assets were downloaded into `public/images`.
+- Original content is centralized in `src/lib/content.ts`.
+- The app uses static routes plus a catch-all route for the current Painted Pot URL structure.
+- External registration, reservation, gift card, and shop links point to the existing systems; no payment UI is implemented here.
