@@ -30,7 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body className="min-h-screen bg-cream text-ink antialiased">
-        <div className="site-shell min-h-screen overflow-hidden">
+        <div className="site-shell min-h-screen overflow-x-hidden">
           <ScrollWaveOverlay />
           <Navbar />
           <main>{children}</main>

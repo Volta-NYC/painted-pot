@@ -55,7 +55,7 @@ export default function Navbar() {
                   </svg>
                 </span>
               </SmartLink>
-              <div className="pointer-events-none absolute left-1/2 top-full w-72 -translate-x-1/2 translate-y-3 rounded-[1.5rem] border border-ink/10 bg-white/95 p-3 opacity-0 shadow-[0_24px_60px_rgba(20,32,49,0.18)] backdrop-blur transition duration-300 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100">
+              <div className="pointer-events-none absolute left-1/2 top-full z-[90] w-72 -translate-x-1/2 translate-y-3 rounded-[1.5rem] border border-ink/10 bg-white/95 p-3 opacity-0 shadow-[0_24px_60px_rgba(20,32,49,0.18)] backdrop-blur transition duration-300 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100">
                 {group.items.map((item) => (
                   <SmartLink key={item.href} href={item.href} className="block rounded-2xl px-4 py-3 text-sm font-bold text-ink/72 transition hover:bg-gold/18 hover:text-ink">
                     {item.label}

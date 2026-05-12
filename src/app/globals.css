@@ -102,11 +102,15 @@ body {
   z-index: 0;
 }
 
-.site-shell > header,
 .site-shell > main,
 .site-shell > footer {
   position: relative;
   z-index: 1;
+}
+
+.site-shell > header {
+  position: relative;
+  z-index: 70;
 }
 
 .scroll-wave-layer {
