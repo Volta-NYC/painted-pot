@@ -55,8 +55,8 @@ export default function Footer() {
 
         <div className="mt-8 flex flex-col gap-3 border-t border-cream/12 pt-8 text-sm text-cream/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Painted Pot. All Rights Reserved.</p>
-          <Link href="https://nyc.voltanpo.org" target="_blank" rel="noreferrer" className="font-bold text-[#63d471] transition hover:text-[#8be39a]">
-            made by Volta
+          <Link href="https://www.novusnyc.org/" target="_blank" rel="noreferrer" className="font-bold text-[#F6B78D] transition hover:text-[#F6B78D]">
+            Made by Novus
           </Link>
         </div>
       </div>
